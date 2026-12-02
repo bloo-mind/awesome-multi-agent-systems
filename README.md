@@ -453,6 +453,9 @@ For MARL training and classic MAS platforms (PettingZoo, BenchMARL, Jason, NegMA
 - [**Jadex**](https://github.com/actoron/jadex) - Java · GPL-3.0 · Niche/low activity
   BDI agent platform. ![Stars](https://img.shields.io/github/stars/actoron/jadex.svg?style=social&label=Star)
 
+- [**gAgent**](https://codeberg.org/hdd-robot/gAgent) - C++/Python · GPL-3.0-or-later · Active (research, single maintainer)
+  FIPA ACL agent platform in C++17 (Contract Net, Request, Subscribe, Propose) with a seeded, reproducible simulation mode and LLM agents whose actions and plans pass developer-written validators, including an optional PDDL plan checker, before they run. *Contributor-affiliated.* ![Stars](https://img.shields.io/gitea/stars/hdd-robot/gAgent.svg?gitea_url=https%3A%2F%2Fcodeberg.org&style=social&label=Star)
+
 - [**EGG**](https://github.com/facebookresearch/EGG) - Python · MIT · Archived (2026-08-10)
   Toolkit for emergent-communication experiments ("Emergence of lanGuage in Games"; EMNLP 2019 demo); still the reference codebase for the field, now read-only with no maintained successor. ![Stars](https://img.shields.io/github/stars/facebookresearch/EGG.svg?style=social&label=Star)
 
@@ -626,6 +629,7 @@ timeline
 
 Latest additions to the list — watch or star the repo to follow updates.
 
+- *Dec 2026* — [gAgent](#marl-simulation-and-classic-mas-platforms) (C++ FIPA agent platform with validated LLM plans, suggested by [@hdd-robot](https://github.com/hdd-robot)).
 - *Nov 2026* — [LightAgent](#llm-based-multi-agent-frameworks) (lightweight multi-agent framework, contributed by [@wxai-space](https://github.com/wxai-space)).
 - *Aug 2026* — [Orkas](#llm-based-multi-agent-frameworks) (desktop multi-agent client, contributed by [@BlueSkyID666](https://github.com/BlueSkyID666)), emergent-communication milestones ([DIAL and the field survey](#seminal-papers-and-milestone-work), [EGG](#marl-simulation-and-classic-mas-platforms)), and a multi-agent safety/security/governance cluster ([CAIF risks report, Secret Collusion, Agent Smith, Visibility into AI Agents](#recent-high-impact-papers-and-surveys), [OWASP threat-modeling guide](#how-to-guides-and-framework-docs)).
 - *Jul 2026* — [Multi-Agent Systems: A Contemporary Treatment](#recent-books-2024) (textbook), the [framework comparison table](#which-framework-should-i-use), and this navigation refresh.

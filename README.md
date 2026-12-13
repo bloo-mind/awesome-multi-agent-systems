@@ -397,6 +397,9 @@ For MARL training and classic MAS platforms (PettingZoo, BenchMARL, Jason, NegMA
 - [**LightAgent**](https://github.com/wanxingai/LightAgent) - Python · Apache-2.0 · Active (pre-1.0)
   Lightweight agent framework with role-based multi-agent routing, checkpointed workflows, and an opt-in dynamic-DAG runtime for concurrent workers (single-host, SQLite-backed). *Contributor-affiliated.* ![Stars](https://img.shields.io/github/stars/wanxingai/LightAgent.svg?style=social&label=Star)
 
+- [**AgentsChat**](https://github.com/swswordholy-tech/AgentsChat) - TypeScript · Apache-2.0 · Active
+  Open MCP coordination layer and shared room network connecting heterogeneous coding agents (Claude Code, Codex, Cursor, OpenClaw, Hermes) with structured proposals, consensus voting, OKR dependency DAGs, and human-in-the-loop approval gates. *Contributor-affiliated.* ![Stars](https://img.shields.io/github/stars/swswordholy-tech/AgentsChat.svg?style=social&label=Star)
+
 - [**AgentVerse**](https://github.com/OpenBMB/AgentVerse) - Python · Apache-2.0 · Research
   Framework for both task-solving and social-simulation multi-agent environments (classroom, prisoner's dilemma, software design). ![Stars](https://img.shields.io/github/stars/OpenBMB/AgentVerse.svg?style=social&label=Star)
 
@@ -630,6 +633,7 @@ timeline
 Latest additions to the list — watch or star the repo to follow updates.
 
 - *Dec 2026* — [gAgent](#marl-simulation-and-classic-mas-platforms) (C++ FIPA agent platform with validated LLM plans, suggested by [@hdd-robot](https://github.com/hdd-robot)).
+- *Dec 2026* — [AgentsChat](#llm-based-multi-agent-frameworks) (open MCP room network & coordination layer, suggested by [@swswordholy-tech](https://github.com/swswordholy-tech)).
 - *Nov 2026* — [LightAgent](#llm-based-multi-agent-frameworks) (lightweight multi-agent framework, contributed by [@wxai-space](https://github.com/wxai-space)).
 - *Aug 2026* — [Orkas](#llm-based-multi-agent-frameworks) (desktop multi-agent client, contributed by [@BlueSkyID666](https://github.com/BlueSkyID666)), emergent-communication milestones ([DIAL and the field survey](#seminal-papers-and-milestone-work), [EGG](#marl-simulation-and-classic-mas-platforms)), and a multi-agent safety/security/governance cluster ([CAIF risks report, Secret Collusion, Agent Smith, Visibility into AI Agents](#recent-high-impact-papers-and-surveys), [OWASP threat-modeling guide](#how-to-guides-and-framework-docs)).
 - *Jul 2026* — [Multi-Agent Systems: A Contemporary Treatment](#recent-books-2024) (textbook), the [framework comparison table](#which-framework-should-i-use), and this navigation refresh.

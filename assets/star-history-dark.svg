@@ -1,22 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
-<title>Cumulative GitHub stars over time: 10 as of 2026-12-07</title>
-<line x1="52" y1="261.6" x2="636" y2="261.6" stroke="#2c2c2a" stroke-width="1"/>
-<text x="44" y="265.6" text-anchor="end" fill="#898781" style="font-variant-numeric: tabular-nums">2</text>
-<line x1="52" y1="203.2" x2="636" y2="203.2" stroke="#2c2c2a" stroke-width="1"/>
-<text x="44" y="207.2" text-anchor="end" fill="#898781" style="font-variant-numeric: tabular-nums">4</text>
-<line x1="52" y1="144.8" x2="636" y2="144.8" stroke="#2c2c2a" stroke-width="1"/>
-<text x="44" y="148.8" text-anchor="end" fill="#898781" style="font-variant-numeric: tabular-nums">6</text>
-<line x1="52" y1="86.4" x2="636" y2="86.4" stroke="#2c2c2a" stroke-width="1"/>
-<text x="44" y="90.4" text-anchor="end" fill="#898781" style="font-variant-numeric: tabular-nums">8</text>
+<title>Cumulative GitHub stars over time: 11 as of 2026-12-15</title>
+<line x1="52" y1="222.7" x2="636" y2="222.7" stroke="#2c2c2a" stroke-width="1"/>
+<text x="44" y="226.7" text-anchor="end" fill="#898781" style="font-variant-numeric: tabular-nums">5</text>
+<line x1="52" y1="125.3" x2="636" y2="125.3" stroke="#2c2c2a" stroke-width="1"/>
+<text x="44" y="129.3" text-anchor="end" fill="#898781" style="font-variant-numeric: tabular-nums">10</text>
 <line x1="52" y1="28.0" x2="636" y2="28.0" stroke="#2c2c2a" stroke-width="1"/>
-<text x="44" y="32.0" text-anchor="end" fill="#898781" style="font-variant-numeric: tabular-nums">10</text>
+<text x="44" y="32.0" text-anchor="end" fill="#898781" style="font-variant-numeric: tabular-nums">15</text>
 <line x1="52" y1="320.0" x2="636" y2="320.0" stroke="#383835" stroke-width="1"/>
-<text x="112.8" y="340" text-anchor="middle" fill="#898781">May 2026</text>
-<text x="261.3" y="340" text-anchor="middle" fill="#898781">Jul</text>
-<text x="412.1" y="340" text-anchor="middle" fill="#898781">Sep</text>
-<text x="560.6" y="340" text-anchor="middle" fill="#898781">Nov</text>
-<path d="M52.0,290.8 L54.4,261.6 L256.4,232.4 L409.7,203.2 L455.9,174.0 L463.2,144.8 L594.6,115.6 L601.9,86.4 L623.8,57.2 L636.0,28.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="636.0" cy="28.0" r="4" fill="#3987e5"/>
-<text x="646.0" y="32.0" fill="#ffffff" font-weight="600" font-size="13">10 ★</text>
-<text x="636" y="354" text-anchor="end" fill="#898781" font-size="11">as of 2026-12-07</text>
+<text x="111.6" y="340" text-anchor="middle" fill="#898781">May 2026</text>
+<text x="257.0" y="340" text-anchor="middle" fill="#898781">Jul</text>
+<text x="404.8" y="340" text-anchor="middle" fill="#898781">Sep</text>
+<text x="550.2" y="340" text-anchor="middle" fill="#898781">Nov</text>
+<path d="M52.0,300.5 L54.4,281.1 L252.2,261.6 L402.4,242.1 L447.7,222.7 L454.8,203.2 L583.6,183.7 L590.7,164.3 L612.2,144.8 L624.1,125.3 L636.0,105.9" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="636.0" cy="105.9" r="4" fill="#3987e5"/>
+<text x="646.0" y="109.9" fill="#ffffff" font-weight="600" font-size="13">11 ★</text>
+<text x="636" y="354" text-anchor="end" fill="#898781" font-size="11">as of 2026-12-15</text>
 </svg>

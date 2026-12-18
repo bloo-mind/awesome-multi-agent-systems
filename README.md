@@ -397,6 +397,9 @@ For MARL training and classic MAS platforms (PettingZoo, BenchMARL, Jason, NegMA
 - [**LightAgent**](https://github.com/wanxingai/LightAgent) - Python · Apache-2.0 · Active (pre-1.0)
   Lightweight agent framework with role-based multi-agent routing, checkpointed workflows, and an opt-in dynamic-DAG runtime for concurrent workers (single-host, SQLite-backed). *Contributor-affiliated.* ![Stars](https://img.shields.io/github/stars/wanxingai/LightAgent.svg?style=social&label=Star)
 
+- [**RocketRide**](https://github.com/rocketride-org/rocketride-server) - C++/Python/TypeScript · MIT · Active
+  Pipeline runtime (C++ engine, Python and TypeScript SDKs, MCP server) where its own agent node and CrewAI, LangChain, LlamaIndex and Deep Agents nodes run side by side, each with its own model; framework agents are rebuilt from node settings rather than run as existing framework code. *Contributor-affiliated.* ![Stars](https://img.shields.io/github/stars/rocketride-org/rocketride-server.svg?style=social&label=Star)
+
 - [**AgentVerse**](https://github.com/OpenBMB/AgentVerse) - Python · Apache-2.0 · Research
   Framework for both task-solving and social-simulation multi-agent environments (classroom, prisoner's dilemma, software design). ![Stars](https://img.shields.io/github/stars/OpenBMB/AgentVerse.svg?style=social&label=Star)
 
@@ -629,7 +632,7 @@ timeline
 
 Latest additions to the list — watch or star the repo to follow updates.
 
-- *Dec 2026* — [gAgent](#marl-simulation-and-classic-mas-platforms) (C++ FIPA agent platform with validated LLM plans, suggested by [@hdd-robot](https://github.com/hdd-robot)).
+- *Dec 2026* — [gAgent](#marl-simulation-and-classic-mas-platforms) (C++ FIPA agent platform with validated LLM plans, suggested by [@hdd-robot](https://github.com/hdd-robot)) and [RocketRide](#llm-based-multi-agent-frameworks) (pipeline runtime running agents from several frameworks side by side, contributed by [@mithileshgau](https://github.com/mithileshgau)).
 - *Nov 2026* — [LightAgent](#llm-based-multi-agent-frameworks) (lightweight multi-agent framework, contributed by [@wxai-space](https://github.com/wxai-space)).
 - *Aug 2026* — [Orkas](#llm-based-multi-agent-frameworks) (desktop multi-agent client, contributed by [@BlueSkyID666](https://github.com/BlueSkyID666)), emergent-communication milestones ([DIAL and the field survey](#seminal-papers-and-milestone-work), [EGG](#marl-simulation-and-classic-mas-platforms)), and a multi-agent safety/security/governance cluster ([CAIF risks report, Secret Collusion, Agent Smith, Visibility into AI Agents](#recent-high-impact-papers-and-surveys), [OWASP threat-modeling guide](#how-to-guides-and-framework-docs)).
 - *Jul 2026* — [Multi-Agent Systems: A Contemporary Treatment](#recent-books-2024) (textbook), the [framework comparison table](#which-framework-should-i-use), and this navigation refresh.

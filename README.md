@@ -330,6 +330,8 @@ Items are chosen for (a) field-shaping benchmarks/tooling, (b) reproducibility/e
 ### Frameworks, libraries, and tools
 
 Framework selection is often the biggest "time sink" decision in MAS work. Start with the comparison below, then use the full lists for language, license, adoption, and maturity signals.
+- [**TxGuard**](https://github.com/idioma/txguard) - Pre-sign transaction & EIP-712 security firewall for AI agents (2026) · MIT
+  Runtime security layer for autonomous agents holding wallets (6 EVM chains + Solana). Simulates unsigned calldata via `eth_simulateV1`, detects honeypots and phishing signatures (Permit, Permit2, Seaport, SafeTx), and exposes 13 MCP tools + A2A + x402 returning ALLOW/WARN/BLOCK verdicts. `security`, `MCP`, `A2A`, `x402`.
 
 #### Which framework should I use?
 

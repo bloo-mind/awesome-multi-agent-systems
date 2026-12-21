@@ -511,6 +511,7 @@ A fast-emerging layer in LLM-based multi-agent systems: open protocols standardi
 
 - [**Agent Network Protocol (ANP)**](https://github.com/agent-network-protocol/AgentNetworkProtocol) - Decentralised networking · ANP community (2024) · MIT
   A W3C-aligned protocol for decentralised agent identity, discovery, and communication using a three-layer architecture built on DIDs and Verifiable Credentials; aims to be the networking layer for the "Agentic Web." ![Stars](https://img.shields.io/github/stars/agent-network-protocol/AgentNetworkProtocol.svg?style=social&label=Star)
+- [**ReMynd MCP**](https://github.com/move37-com/remynd-mcp) - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 
 ## Reproducibility and community

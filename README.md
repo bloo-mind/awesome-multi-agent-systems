@@ -406,6 +406,9 @@ For MARL training and classic MAS platforms (PettingZoo, BenchMARL, Jason, NegMA
 - [**Concordia**](https://github.com/google-deepmind/concordia) - Python · Apache-2.0 · Active (research)
   DeepMind library for generative agent-based modelling of social interaction—bridges LLM agents and the ABM tradition. ![Stars](https://img.shields.io/github/stars/google-deepmind/concordia.svg?style=social&label=Star)
 
+- [**Plex AI**](https://github.com/pnetcloud/plex-ai) - Python · MIT · Active
+  Coordinates specialist coding agents with role-specific model profiles and validated handoff contracts. ![Stars](https://img.shields.io/github/stars/pnetcloud/plex-ai.svg?style=social&label=Star)
+
 #### MARL, simulation, and classic MAS platforms
 
 - [**Ray**](https://github.com/ray-project/ray) - (incl. RLlib) — Python/C++ · Apache-2.0 · Production/active

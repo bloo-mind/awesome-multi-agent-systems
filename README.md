@@ -406,6 +406,15 @@ For MARL training and classic MAS platforms (PettingZoo, BenchMARL, Jason, NegMA
 - [**Concordia**](https://github.com/google-deepmind/concordia) - Python · Apache-2.0 · Active (research)
   DeepMind library for generative agent-based modelling of social interaction—bridges LLM agents and the ABM tradition. ![Stars](https://img.shields.io/github/stars/google-deepmind/concordia.svg?style=social&label=Star)
 
+<details>
+
+  <summary>🌱 <b>Emerging projects</b> — tools for coordinating multiple agents that don't have much adoption yet (click to expand)</summary>
+
+- [**Plex AI**](https://github.com/pnetcloud/plex-ai) - Python · MIT · Active (pre-1.0, single maintainer)
+  Installs a team of specialist roles (PM, developer, reviewer, QA and others) as native subagents in Codex, Claude Code and Antigravity, with a model setting per role; the main chat assigns the work, and a script checks the structure of each handoff. Its documentation says live runs in Claude Code are still unverified. *Contributor-affiliated.* ![Stars](https://img.shields.io/github/stars/pnetcloud/plex-ai.svg?style=social&label=Star)
+
+</details>
+
 #### MARL, simulation, and classic MAS platforms
 
 - [**Ray**](https://github.com/ray-project/ray) - (incl. RLlib) — Python/C++ · Apache-2.0 · Production/active
@@ -632,7 +641,7 @@ timeline
 
 Latest additions to the list — watch or star the repo to follow updates.
 
-- *Dec 2026* — [gAgent](#marl-simulation-and-classic-mas-platforms) (C++ FIPA agent platform with validated LLM plans, suggested by [@hdd-robot](https://github.com/hdd-robot)) and [RocketRide](#llm-based-multi-agent-frameworks) (pipeline runtime running agents from several frameworks side by side, contributed by [@mithileshgau](https://github.com/mithileshgau)).
+- *Dec 2026* — [gAgent](#marl-simulation-and-classic-mas-platforms) (C++ FIPA agent platform with validated LLM plans, suggested by [@hdd-robot](https://github.com/hdd-robot)) and [RocketRide](#llm-based-multi-agent-frameworks) (pipeline runtime running agents from several frameworks side by side, contributed by [@mithileshgau](https://github.com/mithileshgau)), plus a collapsed *Emerging projects* block under [LLM-based multi-agent frameworks](#llm-based-multi-agent-frameworks), starting with Plex AI (specialist subagent teams for coding clients, contributed by [@pnetcloud](https://github.com/pnetcloud)).
 - *Nov 2026* — [LightAgent](#llm-based-multi-agent-frameworks) (lightweight multi-agent framework, contributed by [@wxai-space](https://github.com/wxai-space)).
 - *Aug 2026* — [Orkas](#llm-based-multi-agent-frameworks) (desktop multi-agent client, contributed by [@BlueSkyID666](https://github.com/BlueSkyID666)), emergent-communication milestones ([DIAL and the field survey](#seminal-papers-and-milestone-work), [EGG](#marl-simulation-and-classic-mas-platforms)), and a multi-agent safety/security/governance cluster ([CAIF risks report, Secret Collusion, Agent Smith, Visibility into AI Agents](#recent-high-impact-papers-and-surveys), [OWASP threat-modeling guide](#how-to-guides-and-framework-docs)).
 - *Jul 2026* — [Multi-Agent Systems: A Contemporary Treatment](#recent-books-2024) (textbook), the [framework comparison table](#which-framework-should-i-use), and this navigation refresh.
@@ -643,6 +652,7 @@ Latest additions to the list — watch or star the repo to follow updates.
 Curation quality depends on transparency. This list operates under the following rules:
 
 - **Same bar for everyone.** Every entry — including maintainer-affiliated ones — must meet the [curation criteria](#curation-criteria): primary source, demonstrated impact or clear milestone status, and a neutral annotation.
+- **One marked exception.** The *Emerging projects* block under [LLM-based multi-agent frameworks](#llm-based-multi-agent-frameworks) lists on-topic tools that have not shown demonstrated impact yet. They meet the [conditions in CONTRIBUTING.md](CONTRIBUTING.md#emerging-projects) and move up once they have independent adoption.
 - **Affiliations are disclosed.** Entries authored by or affiliated with list maintainers are explicitly marked *maintainer-affiliated* (currently one: [Multi-Agent Systems: A Contemporary Treatment](#recent-books-2024)). Independent challenges to any affiliated entry are welcome via issue or PR.
 - **Removal is part of curation.** Entries are removed or flagged when links die without an official mirror, projects are archived without historical significance, or a resource is clearly superseded. Archived-but-historically-important resources (e.g., MPE, Hanabi Learning Environment, pyDCOP) stay listed with their archival status stated.
 - **Maintainers:** [bloo-mind](https://github.com/bloo-mind) (lead: Dell Zhang). External co-maintainers from the classical MAS, MARL, and LLM-agent communities are actively welcomed — open an issue to volunteer.

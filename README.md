@@ -413,6 +413,9 @@ For MARL training and classic MAS platforms (PettingZoo, BenchMARL, Jason, NegMA
 - [**Plex AI**](https://github.com/pnetcloud/plex-ai) - Python · MIT · Active (pre-1.0, single maintainer)
   Installs a team of specialist roles (PM, developer, reviewer, QA and others) as native subagents in Codex, Claude Code and Antigravity, with a model setting per role; the main chat assigns the work, and a script checks the structure of each handoff. Its documentation says live runs in Claude Code are still unverified. *Contributor-affiliated.* ![Stars](https://img.shields.io/github/stars/pnetcloud/plex-ai.svg?style=social&label=Star)
 
+- [**ChatTable**](https://github.com/Garyxie-ing/chattable) - TypeScript · MIT · Active (pre-1.0)
+  Browser-based multi-AI group-chat roundtable where several LLM seats (configurable model, persona, and role) discuss a topic in one shared thread, with meeting modes, cost display, and export of the result; runs against OpenAI-compatible endpoints and ships a no-key demo mode. Adoption is still minimal (single-digit stars/forks), so it belongs in Emerging rather than the main list. *Maintainer-affiliated.* ![Stars](https://img.shields.io/github/stars/Garyxie-ing/chattable.svg?style=social&label=Star)
+
 </details>
 
 #### MARL, simulation, and classic MAS platforms

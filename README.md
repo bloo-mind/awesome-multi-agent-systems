@@ -413,6 +413,9 @@ For MARL training and classic MAS platforms (PettingZoo, BenchMARL, Jason, NegMA
 - [**Plex AI**](https://github.com/pnetcloud/plex-ai) - Python · MIT · Active (pre-1.0, single maintainer)
   Installs a team of specialist roles (PM, developer, reviewer, QA and others) as native subagents in Codex, Claude Code and Antigravity, with a model setting per role; the main chat assigns the work, and a script checks the structure of each handoff. Its documentation says live runs in Claude Code are still unverified. *Contributor-affiliated.* ![Stars](https://img.shields.io/github/stars/pnetcloud/plex-ai.svg?style=social&label=Star)
 
+- [**ChatTable**](https://github.com/Garyxie-ing/chattable) - TypeScript · MIT · Active (pre-1.0)
+  Browser app where several LLM seats, each with its own model and persona, share one group chat. They answer a message in parallel, see each other's earlier replies, and run in free-chat, compare or debate mode; each reply shows an estimated cost, and a chat exports to Markdown. *Contributor-affiliated.* ![Stars](https://img.shields.io/github/stars/Garyxie-ing/chattable.svg?style=social&label=Star)
+
 </details>
 
 #### MARL, simulation, and classic MAS platforms
@@ -641,7 +644,7 @@ timeline
 
 Latest additions to the list — watch or star the repo to follow updates.
 
-- *Dec 2026* — [gAgent](#marl-simulation-and-classic-mas-platforms) (C++ FIPA agent platform with validated LLM plans, suggested by [@hdd-robot](https://github.com/hdd-robot)) and [RocketRide](#llm-based-multi-agent-frameworks) (pipeline runtime running agents from several frameworks side by side, contributed by [@mithileshgau](https://github.com/mithileshgau)), plus a collapsed *Emerging projects* block under [LLM-based multi-agent frameworks](#llm-based-multi-agent-frameworks), starting with Plex AI (specialist subagent teams for coding clients, contributed by [@pnetcloud](https://github.com/pnetcloud)).
+- *Dec 2026* — [gAgent](#marl-simulation-and-classic-mas-platforms) (C++ FIPA agent platform with validated LLM plans, suggested by [@hdd-robot](https://github.com/hdd-robot)) and [RocketRide](#llm-based-multi-agent-frameworks) (pipeline runtime running agents from several frameworks side by side, contributed by [@mithileshgau](https://github.com/mithileshgau)), plus a collapsed *Emerging projects* block under [LLM-based multi-agent frameworks](#llm-based-multi-agent-frameworks), starting with Plex AI (specialist subagent teams for coding clients, contributed by [@pnetcloud](https://github.com/pnetcloud)) and ChatTable (LLM personas in one group chat, contributed by [@Garyxie-ing](https://github.com/Garyxie-ing)).
 - *Nov 2026* — [LightAgent](#llm-based-multi-agent-frameworks) (lightweight multi-agent framework, contributed by [@wxai-space](https://github.com/wxai-space)).
 - *Aug 2026* — [Orkas](#llm-based-multi-agent-frameworks) (desktop multi-agent client, contributed by [@BlueSkyID666](https://github.com/BlueSkyID666)), emergent-communication milestones ([DIAL and the field survey](#seminal-papers-and-milestone-work), [EGG](#marl-simulation-and-classic-mas-platforms)), and a multi-agent safety/security/governance cluster ([CAIF risks report, Secret Collusion, Agent Smith, Visibility into AI Agents](#recent-high-impact-papers-and-surveys), [OWASP threat-modeling guide](#how-to-guides-and-framework-docs)).
 - *Jul 2026* — [Multi-Agent Systems: A Contemporary Treatment](#recent-books-2024) (textbook), the [framework comparison table](#which-framework-should-i-use), and this navigation refresh.

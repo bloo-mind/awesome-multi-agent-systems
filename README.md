@@ -471,6 +471,9 @@ For MARL training and classic MAS platforms (PettingZoo, BenchMARL, Jason, NegMA
 - [**gAgent**](https://codeberg.org/hdd-robot/gAgent) - C++/Python · GPL-3.0-or-later · Active (research, single maintainer)
   FIPA ACL agent platform in C++17 (Contract Net, Request, Subscribe, Propose) with a seeded, reproducible simulation mode and LLM agents whose actions and plans pass developer-written validators, including an optional PDDL plan checker, before they run. *Contributor-affiliated.* ![Stars](https://img.shields.io/gitea/stars/hdd-robot/gAgent.svg?gitea_url=https%3A%2F%2Fcodeberg.org&style=social&label=Star)
 
+- [**DECOY**](https://github.com/HATS-ICT/decoy) - Python · MIT · Research code, maintenance status unspecified
+  Counter-Strike: Global Offensive reduced to waypoint-level movement decisions for multi-agent planning research, with combat outcomes resolved by models trained on tournament data (no aiming or shooting control); PettingZoo AEC API, [WSC 2025 paper](https://doi.org/10.1109/WSC68292.2025.11338948). *Contributor-affiliated.* ![Stars](https://img.shields.io/github/stars/HATS-ICT/decoy.svg?style=social&label=Star)
+
 - [**EGG**](https://github.com/facebookresearch/EGG) - Python · MIT · Archived (2026-08-10)
   Toolkit for emergent-communication experiments ("Emergence of lanGuage in Games"; EMNLP 2019 demo); still the reference codebase for the field, now read-only with no maintained successor. ![Stars](https://img.shields.io/github/stars/facebookresearch/EGG.svg?style=social&label=Star)
 

@@ -471,6 +471,9 @@ For MARL training and classic MAS platforms (PettingZoo, BenchMARL, Jason, NegMA
 - [**gAgent**](https://codeberg.org/hdd-robot/gAgent) - C++/Python · GPL-3.0-or-later · Active (research, single maintainer)
   FIPA ACL agent platform in C++17 (Contract Net, Request, Subscribe, Propose) with a seeded, reproducible simulation mode and LLM agents whose actions and plans pass developer-written validators, including an optional PDDL plan checker, before they run. *Contributor-affiliated.* ![Stars](https://img.shields.io/gitea/stars/hdd-robot/gAgent.svg?gitea_url=https%3A%2F%2Fcodeberg.org&style=social&label=Star)
 
+- [**DECOY**](https://github.com/HATS-ICT/decoy) - Python · MIT · Research code, maintenance status unspecified
+  Counter-Strike: Global Offensive reduced to waypoint-level movement decisions for multi-agent planning research, with combat outcomes resolved by models trained on tournament data (no aiming or shooting control); PettingZoo AEC API, one map (Dust II) and one environment per process ([WSC 2025 paper](https://arxiv.org/abs/2509.06355)). *Contributor-affiliated.* ![Stars](https://img.shields.io/github/stars/HATS-ICT/decoy.svg?style=social&label=Star)
+
 - [**EGG**](https://github.com/facebookresearch/EGG) - Python · MIT · Archived (2026-08-10)
   Toolkit for emergent-communication experiments ("Emergence of lanGuage in Games"; EMNLP 2019 demo); still the reference codebase for the field, now read-only with no maintained successor. ![Stars](https://img.shields.io/github/stars/facebookresearch/EGG.svg?style=social&label=Star)
 
@@ -644,6 +647,7 @@ timeline
 
 Latest additions to the list — watch or star the repo to follow updates.
 
+- *Jan 2027* — [DECOY](#marl-simulation-and-classic-mas-platforms) (team-planning environment built on Counter-Strike, contributed by [@wangyz1999](https://github.com/wangyz1999)).
 - *Dec 2026* — [gAgent](#marl-simulation-and-classic-mas-platforms) (C++ FIPA agent platform with validated LLM plans, suggested by [@hdd-robot](https://github.com/hdd-robot)) and [RocketRide](#llm-based-multi-agent-frameworks) (pipeline runtime running agents from several frameworks side by side, contributed by [@mithileshgau](https://github.com/mithileshgau)), plus a collapsed *Emerging projects* block under [LLM-based multi-agent frameworks](#llm-based-multi-agent-frameworks), starting with Plex AI (specialist subagent teams for coding clients, contributed by [@pnetcloud](https://github.com/pnetcloud)) and ChatTable (LLM personas in one group chat, contributed by [@Garyxie-ing](https://github.com/Garyxie-ing)).
 - *Nov 2026* — [LightAgent](#llm-based-multi-agent-frameworks) (lightweight multi-agent framework, contributed by [@wxai-space](https://github.com/wxai-space)).
 - *Aug 2026* — [Orkas](#llm-based-multi-agent-frameworks) (desktop multi-agent client, contributed by [@BlueSkyID666](https://github.com/BlueSkyID666)), emergent-communication milestones ([DIAL and the field survey](#seminal-papers-and-milestone-work), [EGG](#marl-simulation-and-classic-mas-platforms)), and a multi-agent safety/security/governance cluster ([CAIF risks report, Secret Collusion, Agent Smith, Visibility into AI Agents](#recent-high-impact-papers-and-surveys), [OWASP threat-modeling guide](#how-to-guides-and-framework-docs)).
